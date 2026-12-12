@@ -1,0 +1,86 @@
+name: Update official announcements and publish Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      sync_announcements:
+        description: Check official CN patch announcements before publishing
+        type: boolean
+        default: true
+  schedule:
+    # UTC 05:23 = Beijing 13:23. GitHub schedules can be delayed.
+    - cron: '23 5 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rune-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check official CN announcements
+        id: sync
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.sync_announcements)
+        continue-on-error: true
+        run: python -X utf8 update_official.py
+      - name: Retain existing data if the official service is unavailable
+        if: steps.sync.outcome == 'failure'
+        run: |
+          echo "::warning::Official announcement sync failed. Existing verified data retained."
+          echo "Official announcement sync failed; existing verified data retained." >> "$GITHUB_STEP_SUMMARY"
+      - name: Build and verify
+        run: |
+          python -X utf8 build.py
+          python -X utf8 -m unittest discover -s tests -v
+          python -X utf8 tools/validate_site.py
+          node --check app.js
+          node --check history-view.js
+          node --check text-format.js
+      - name: Save updated data in the repository
+        if: steps.sync.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data.json data.js glossary.json glossary.js update-history.json site-meta.json site-meta.js update-ledger.json updates.js update-report.json index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Update official CN rune-card announcements"
+            git push
+          fi
+      - name: Prepare browser files
+        run: python -X utf8 tools/prepare_site.py
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

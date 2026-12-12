@@ -1,0 +1,2568 @@
+[
+  {
+    "label": "虚幻武器",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "失效距离：15 >>> 25。"
+    ],
+    "cardIds": [
+      50
+    ],
+    "cardNames": [
+      "虚幻武器"
+    ],
+    "id": "8635057072225645077:0",
+    "articleId": "8635057072225645077",
+    "version": "7.3g",
+    "major": 7,
+    "publishedAt": "2026-11-25 17:00:00",
+    "effectiveDate": "2026-11-26",
+    "sourceTitle": "《英雄联盟手游》7.3g版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=8635057072225645077"
+  },
+  {
+    "label": "残暴之力",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "适应之力：20 >>> 30。"
+    ],
+    "cardIds": [
+      178
+    ],
+    "cardNames": [
+      "残暴之力"
+    ],
+    "id": "4344664318929419972:9",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "秘术冲拳",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "减少的冷却时间：0.5秒 >>> 0.8秒。"
+    ],
+    "cardIds": [
+      122
+    ],
+    "cardNames": [
+      "秘术冲拳"
+    ],
+    "id": "4344664318929419972:8",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "烟霞回锋",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "位移时的伤害减免：20% >>> 15%。",
+      "每0.75秒造成的伤害：120～180 + 30%额外攻击力 + 15%法术强度 >>> 60～120 + 30%额外攻击力 + 15%法术强度。"
+    ],
+    "cardIds": [
+      94
+    ],
+    "cardNames": [
+      "烟霞回锋"
+    ],
+    "id": "4344664318929419972:7",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "飞沙走石",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "伤害：60～180 + 40%额外攻击力 + 30%法术强度 + 4%目标最大生命值 >>> 40～120 + 30%额外攻击力 + 10%法术强度 + 2%目标最大生命值。"
+    ],
+    "cardIds": [
+      101
+    ],
+    "cardNames": [
+      "飞沙走石"
+    ],
+    "id": "4344664318929419972:6",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "万众和声",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "移动速度加成：30% >>> 15%。",
+      "获得的护盾：10%基础生命值 >>> 5%基础生命值。",
+      "治疗量：3%已损失生命值 >>> 2%已损失生命值。"
+    ],
+    "cardIds": [
+      42
+    ],
+    "cardNames": [
+      "万众和声"
+    ],
+    "id": "4344664318929419972:5",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "光辉誓约",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "激活时的固定伤害格挡：10～60 + 3000%治疗和护盾强度 >>> 10～30 + 2000%治疗和护盾强度。"
+    ],
+    "cardIds": [
+      6
+    ],
+    "cardNames": [
+      "光辉誓约"
+    ],
+    "id": "4344664318929419972:4",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "仆从打击",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "获得的暴击率：25% >>> 40%。"
+    ],
+    "cardIds": [
+      41
+    ],
+    "cardNames": [
+      "仆从打击"
+    ],
+    "id": "4344664318929419972:3",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "奥术幻影",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "召唤幻影的概率：20% >>> 30%。",
+      "幻影效能：50% >>> 80%。"
+    ],
+    "cardIds": [
+      48
+    ],
+    "cardNames": [
+      "奥术幻影"
+    ],
+    "id": "4344664318929419972:2",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "多重武装",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了敌方目标同时受到多名英雄的装备伤害时，“多重武装”未能触发的问题。"
+    ],
+    "cardIds": [
+      110
+    ],
+    "cardNames": [
+      "多重武装"
+    ],
+    "id": "4344664318929419972:13",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "体验优化",
+    "category": "优化",
+    "section": "体验优化",
+    "lines": [
+      "优化了K/DA系列符文卡的命中音效。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "4344664318929419972:12",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "力拔山兮",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "获得的移动速度加成：4% >>> 2%。",
+      "满层持续时间：5秒 >>> 4秒。"
+    ],
+    "cardIds": [
+      102
+    ],
+    "cardNames": [
+      "力拔山兮"
+    ],
+    "id": "4344664318929419972:11",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "风引万象",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "冷却时间：8秒 >>> 25秒。"
+    ],
+    "cardIds": [
+      153
+    ],
+    "cardNames": [
+      "风引万象"
+    ],
+    "id": "4344664318929419972:10",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "仆从救驾",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "剩余冷却时间缩减比例：10% >>> 20%。"
+    ],
+    "cardIds": [
+      38
+    ],
+    "cardNames": [
+      "仆从救驾"
+    ],
+    "id": "4344664318929419972:1",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "让我爽一下",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "冷却时间：150秒 >>> 90秒。"
+    ],
+    "cardIds": [
+      7
+    ],
+    "cardNames": [
+      "让我爽一下"
+    ],
+    "id": "4344664318929419972:0",
+    "articleId": "4344664318929419972",
+    "version": "7.3f",
+    "major": 7,
+    "publishedAt": "2026-11-11 17:00:00",
+    "effectiveDate": "2026-11-12",
+    "sourceTitle": "《英雄联盟手游》7.3f版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=4344664318929419972"
+  },
+  {
+    "label": "符文卡上架",
+    "category": "新增",
+    "section": "符文卡上架",
+    "lines": [
+      "K/DA系列",
+      "星之守护系列",
+      "仆从系列",
+      "以沙化形",
+      "奥术幻影",
+      "让我爽一下"
+    ],
+    "cardIds": [
+      7,
+      48,
+      49
+    ],
+    "cardNames": [
+      "让我爽一下",
+      "奥术幻影",
+      "以沙化形"
+    ],
+    "id": "9383406793077244184:0",
+    "articleId": "9383406793077244184",
+    "version": "7.3e",
+    "major": 7,
+    "publishedAt": "2026-11-04 17:00:36",
+    "effectiveDate": "2026-11-05",
+    "sourceTitle": "《英雄联盟手游》7.3e版本更新及娱乐模式调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9383406793077244184"
+  },
+  {
+    "label": "灼红迸裂",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "冷却时间：5秒 >>> 4秒。"
+    ],
+    "cardIds": [
+      24
+    ],
+    "cardNames": [
+      "灼红迸裂"
+    ],
+    "id": "14215211339144283285:5",
+    "articleId": "14215211339144283285",
+    "version": "7.3d",
+    "major": 7,
+    "publishedAt": "2026-10-28 17:05:03",
+    "effectiveDate": "2026-10-29",
+    "sourceTitle": "《英雄联盟手游》7.3d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=14215211339144283285"
+  },
+  {
+    "label": "因子扩散",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "扩散的治疗和护盾量：50% >>> 40%。"
+    ],
+    "cardIds": [
+      129
+    ],
+    "cardNames": [
+      "因子扩散"
+    ],
+    "id": "14215211339144283285:4",
+    "articleId": "14215211339144283285",
+    "version": "7.3d",
+    "major": 7,
+    "publishedAt": "2026-10-28 17:05:03",
+    "effectiveDate": "2026-10-29",
+    "sourceTitle": "《英雄联盟手游》7.3d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=14215211339144283285"
+  },
+  {
+    "label": "红蓝混音",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每分钟基础叠层上限：60 >>> 75。"
+    ],
+    "cardIds": [
+      34
+    ],
+    "cardNames": [
+      "红蓝混音"
+    ],
+    "id": "14215211339144283285:3",
+    "articleId": "14215211339144283285",
+    "version": "7.3d",
+    "major": 7,
+    "publishedAt": "2026-10-28 17:05:03",
+    "effectiveDate": "2026-10-29",
+    "sourceTitle": "《英雄联盟手游》7.3d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=14215211339144283285"
+  },
+  {
+    "label": "逐拍追猎",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每层提供的钢霸符：8 >>> 6。"
+    ],
+    "cardIds": [
+      35
+    ],
+    "cardNames": [
+      "逐拍追猎"
+    ],
+    "id": "14215211339144283285:2",
+    "articleId": "14215211339144283285",
+    "version": "7.3d",
+    "major": 7,
+    "publishedAt": "2026-10-28 17:05:03",
+    "effectiveDate": "2026-10-29",
+    "sourceTitle": "《英雄联盟手游》7.3d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=14215211339144283285"
+  },
+  {
+    "label": "涂鸦系列",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "涂鸦每秒伤害：10～20 + 30%额外攻击力 + 15%法术强度 >>> 5～12 + 30%额外攻击力 + 10%法术强度。"
+    ],
+    "cardIds": [
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "cardNames": [
+      "酸绿泼洒",
+      "灼红迸裂",
+      "锈橙侵蚀",
+      "毒紫蔓延",
+      "霓粉狂飙"
+    ],
+    "id": "14215211339144283285:1",
+    "articleId": "14215211339144283285",
+    "version": "7.3d",
+    "major": 7,
+    "publishedAt": "2026-10-28 17:05:03",
+    "effectiveDate": "2026-10-29",
+    "sourceTitle": "《英雄联盟手游》7.3d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=14215211339144283285"
+  },
+  {
+    "label": "毒紫蔓延",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "涂鸦命中伤害：40～80 + 40%额外攻击力 + 10%法术强度 >>> 20～40 + 40%额外攻击力 + 10%法术强度。"
+    ],
+    "cardIds": [
+      26
+    ],
+    "cardNames": [
+      "毒紫蔓延"
+    ],
+    "id": "14215211339144283285:0",
+    "articleId": "14215211339144283285",
+    "version": "7.3d",
+    "major": 7,
+    "publishedAt": "2026-10-28 17:05:03",
+    "effectiveDate": "2026-10-29",
+    "sourceTitle": "《英雄联盟手游》7.3d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=14215211339144283285"
+  },
+  {
+    "label": "暴风疾走",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "暴击时获得的移动速度与攻击速度：15% >>> 25%"
+    ],
+    "cardIds": [
+      140
+    ],
+    "cardNames": [
+      "暴风疾走"
+    ],
+    "id": "783173403142913451:8",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "歌利亚巨人",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "获得的额外生命值：20% >>> 30%"
+    ],
+    "cardIds": [
+      144
+    ],
+    "cardNames": [
+      "歌利亚巨人"
+    ],
+    "id": "783173403142913451:7",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "越来越大",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每次参与击败获得的额外生命值：15 >>> 30"
+    ],
+    "cardIds": [
+      200
+    ],
+    "cardNames": [
+      "越来越大"
+    ],
+    "id": "783173403142913451:6",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "升级：花晓之剑",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "降低的普攻伤害转治疗比例：100% >>> 300%"
+    ],
+    "cardIds": [
+      74
+    ],
+    "cardNames": [
+      "升级：花晓之剑"
+    ],
+    "id": "783173403142913451:5",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "尤里卡",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "技能急速：25%额外攻击力 + 12%法术强度 >>> 20%额外攻击力 + 10%法术强度"
+    ],
+    "cardIds": [
+      138
+    ],
+    "cardNames": [
+      "尤里卡"
+    ],
+    "id": "783173403142913451:4",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "起源·致命节奏",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每层增加的攻速：9%～20% >>> 6%～15%",
+      "满层的攻击距离：50 >>> 25"
+    ],
+    "cardIds": [
+      155
+    ],
+    "cardNames": [
+      "起源·致命节奏"
+    ],
+    "id": "783173403142913451:3",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "魄罗脑袋",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "伤害减免：3～15（基于等级） >>> 3～12（基于等级）",
+      "降低真实伤害：50% >>> 40%"
+    ],
+    "cardIds": [
+      70
+    ],
+    "cardNames": [
+      "魄罗脑袋"
+    ],
+    "id": "783173403142913451:2",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "坚如磐石",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "伤害减免：3.75～14.25（基于等级） >>> 3.5～10.5（基于等级）"
+    ],
+    "cardIds": [
+      60
+    ],
+    "cardNames": [
+      "坚如磐石"
+    ],
+    "id": "783173403142913451:1",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "剧疗冲流",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "治疗效果：1.5%最大生命值 >>> 1%最大生命值"
+    ],
+    "cardIds": [
+      89
+    ],
+    "cardNames": [
+      "剧疗冲流"
+    ],
+    "id": "783173403142913451:0",
+    "articleId": "783173403142913451",
+    "version": "7.3b",
+    "major": 7,
+    "publishedAt": "2026-10-14 17:00:00",
+    "effectiveDate": "2026-10-15",
+    "sourceTitle": "《英雄联盟手游》7.3b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=783173403142913451"
+  },
+  {
+    "label": "叠1叠",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每层增加的伤害：8 >>> 12。",
+      "额外伤害的冷却时间现在受技能急速影响；叠层本身没有冷却时间。"
+    ],
+    "cardIds": [
+      1
+    ],
+    "cardNames": [
+      "叠1叠"
+    ],
+    "id": "15413436308828016227:9",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "暗裔信标",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "伤害统计：减免后伤害 >>> 减免前伤害。"
+    ],
+    "cardIds": [
+      14
+    ],
+    "cardNames": [
+      "暗裔信标"
+    ],
+    "id": "15413436308828016227:8",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "海克斯科技榴弹",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "另一种伤害的伤害增幅：20% >>> 30%。"
+    ],
+    "cardIds": [
+      28
+    ],
+    "cardNames": [
+      "海克斯科技榴弹"
+    ],
+    "id": "15413436308828016227:7",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "金属加冕",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "释放终极技能后获得的属性：35攻击力、70法术强度、50护甲、50魔法抗性 >>> 30攻击力、60法术强度、40护甲、40魔法抗性。"
+    ],
+    "cardIds": [
+      17
+    ],
+    "cardNames": [
+      "金属加冕"
+    ],
+    "id": "15413436308828016227:6",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "二重奏",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每个目标的冷却时间：5秒 >>> 2秒。"
+    ],
+    "cardIds": [
+      30
+    ],
+    "cardNames": [
+      "二重奏"
+    ],
+    "id": "15413436308828016227:5",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "虚幻武器",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每个独立技能对每个目标现在有1秒冷却时间。"
+    ],
+    "cardIds": [
+      50
+    ],
+    "cardNames": [
+      "虚幻武器"
+    ],
+    "id": "15413436308828016227:4",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "生生不息",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "此次略微回调先前在体验服的削弱内容，整体较上版本有削弱",
+      "获得的护盾比例：150% >>> 200%。"
+    ],
+    "cardIds": [
+      63
+    ],
+    "cardNames": [
+      "生生不息"
+    ],
+    "id": "15413436308828016227:3",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "烈风一瞬",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "此次略微回调先前在体验服的削弱内容，整体较上版本有削弱",
+      "攻击距离：8 >>> 9。"
+    ],
+    "cardIds": [
+      96
+    ],
+    "cardNames": [
+      "烈风一瞬"
+    ],
+    "id": "15413436308828016227:2",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "登峰造极",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "暴击率上限：50% >>> 44.44%。",
+      "超出上限的暴击率转化比例：150% >>> 444%。",
+      "最高转化上限：305% >>> 400%。",
+      "改动后，无需无尽之刃即可到达暴击伤害上限。"
+    ],
+    "cardIds": [
+      160
+    ],
+    "cardNames": [
+      "登峰造极"
+    ],
+    "id": "15413436308828016227:11",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "加速巫术",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "叠层上限：100层 >>> 66层。"
+    ],
+    "cardIds": [
+      150
+    ],
+    "cardNames": [
+      "加速巫术"
+    ],
+    "id": "15413436308828016227:10",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "无限安可",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "在第五轮及以后获得此符文卡时，将立即获得6次使用刷新机会所获得的层数（180层）。"
+    ],
+    "cardIds": [
+      36
+    ],
+    "cardNames": [
+      "无限安可"
+    ],
+    "id": "15413436308828016227:1",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "逐拍追猎",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "触发距离：7 >>> 11。",
+      "每层叠加钢霸符倍率：12 >>> 8。",
+      "优化了逐拍追猎的特效显示。"
+    ],
+    "cardIds": [
+      35
+    ],
+    "cardNames": [
+      "逐拍追猎"
+    ],
+    "id": "15413436308828016227:0",
+    "articleId": "15413436308828016227",
+    "version": "7.3a",
+    "major": 7,
+    "publishedAt": "2026-09-28 17:00:00",
+    "effectiveDate": "2026-09-28",
+    "sourceTitle": "《英雄联盟手游》7.3a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15413436308828016227"
+  },
+  {
+    "label": "符文卡调整",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "优化了部分符文卡提供的数值，现在它们将更具竞争力，例如真实伤害、巫师式思考等。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6377538180085016315:6",
+    "articleId": "6377538180085016315",
+    "version": "7.3",
+    "major": 7,
+    "publishedAt": "2026-09-21 17:04:18",
+    "effectiveDate": "2026-09-22",
+    "sourceTitle": "《英雄联盟手游》7.3版本更新公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6377538180085016315"
+  },
+  {
+    "label": "卡池调整",
+    "category": "调整",
+    "section": "卡池调整",
+    "lines": [
+      "我们优化了符文卡卡池，现在英雄可以更容易选择到英雄所需要的符文卡，我们也会持续优化，尽量避免刷出实际作用较低的符文卡。",
+      "因此，对于某些英雄，套系符文卡包中可选择的符文卡较少，而当选择了套系中的任意一张符文卡之后，剩余同套系符文卡则可以解锁。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6377538180085016315:5",
+    "articleId": "6377538180085016315",
+    "version": "7.3",
+    "major": 7,
+    "publishedAt": "2026-09-21 17:04:18",
+    "effectiveDate": "2026-09-22",
+    "sourceTitle": "《英雄联盟手游》7.3版本更新公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6377538180085016315"
+  },
+  {
+    "label": "音浪赛季主题氛围",
+    "category": "新增",
+    "section": "音浪赛季主题氛围",
+    "lines": [
+      "卡面和选择音效将被重新设计，音乐套系符文卡拥有独特的英雄动态卡面，这些符文卡的效果灵感通常来源于卡面英雄本身。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6377538180085016315:4",
+    "articleId": "6377538180085016315",
+    "version": "7.3",
+    "major": 7,
+    "publishedAt": "2026-09-21 17:04:18",
+    "effectiveDate": "2026-09-22",
+    "sourceTitle": "《英雄联盟手游》7.3版本更新公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6377538180085016315"
+  },
+  {
+    "label": "五连摇滚",
+    "category": "新增",
+    "section": "主题符文卡",
+    "lines": [
+      "大幅增强英雄的持续作战能力，当持有符文卡的英雄获得五连破后，将会有独特的五杀演出，拥有的套系符文卡越多，演出愈加热烈。",
+      "当然，我们也平衡了套系符文卡收集的强度，符文卡本身的能力并不会因为这些套系效果而被掩盖。",
+      "更多新增符文卡信息，可在更新后查看符文图鉴。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6377538180085016315:3",
+    "articleId": "6377538180085016315",
+    "version": "7.3",
+    "major": 7,
+    "publishedAt": "2026-09-21 17:04:18",
+    "effectiveDate": "2026-09-22",
+    "sourceTitle": "《英雄联盟手游》7.3版本更新公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6377538180085016315"
+  },
+  {
+    "label": "真实伤害",
+    "category": "新增",
+    "section": "主题符文卡",
+    "lines": [
+      "上架：真实伤害",
+      "攻击后将额外造成真实伤害，并且随着真实伤害符文卡数量增加，套系中的“二重奏”符文卡提供的所有真实伤害提升也会增加，最多可使自身造成的真实伤害提升100%。"
+    ],
+    "cardIds": [
+      54
+    ],
+    "cardNames": [
+      "真实伤害"
+    ],
+    "id": "6377538180085016315:2",
+    "articleId": "6377538180085016315",
+    "version": "7.3",
+    "major": 7,
+    "publishedAt": "2026-09-21 17:04:18",
+    "effectiveDate": "2026-09-22",
+    "sourceTitle": "《英雄联盟手游》7.3版本更新公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6377538180085016315"
+  },
+  {
+    "label": "心之钢",
+    "category": "新增",
+    "section": "主题符文卡",
+    "lines": [
+      "通过不同途径获得“钢霸符”，每积攒100个“钢霸符”将可以开启一次宝箱：可获得金币、锻造器和额外符文卡。心之钢符文卡越多，每次获得的“钢霸符”数量也会增加。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6377538180085016315:1",
+    "articleId": "6377538180085016315",
+    "version": "7.3",
+    "major": 7,
+    "publishedAt": "2026-09-21 17:04:18",
+    "effectiveDate": "2026-09-22",
+    "sourceTitle": "《英雄联盟手游》7.3版本更新公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6377538180085016315"
+  },
+  {
+    "label": "主题符文卡",
+    "category": "新增",
+    "section": "主题符文卡",
+    "lines": [
+      "此次更新新增了心之钢、真实伤害等多个符文卡套系。大部分套系中的符文卡具有更强联动，同套系符文卡数量越多，通常效果越强。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6377538180085016315:0",
+    "articleId": "6377538180085016315",
+    "version": "7.3",
+    "major": 7,
+    "publishedAt": "2026-09-21 17:04:18",
+    "effectiveDate": "2026-09-22",
+    "sourceTitle": "《英雄联盟手游》7.3版本更新公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6377538180085016315"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "因英雄机制冲突，派克将无法选择符文卡【燃烧精血】。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "16213110214904670224:2",
+    "articleId": "16213110214904670224",
+    "version": "7.2e",
+    "major": 7,
+    "publishedAt": "2026-09-09 17:00:53",
+    "effectiveDate": "2026-09-10",
+    "sourceTitle": "《英雄联盟手游》7.2e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=16213110214904670224"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了符文卡【体修】在升级时提供的锻造器数量异常的问题。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "16213110214904670224:1",
+    "articleId": "16213110214904670224",
+    "version": "7.2e",
+    "major": 7,
+    "publishedAt": "2026-09-09 17:00:53",
+    "effectiveDate": "2026-09-10",
+    "sourceTitle": "《英雄联盟手游》7.2e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=16213110214904670224"
+  },
+  {
+    "label": "新增符文",
+    "category": "新增",
+    "section": "新增符文",
+    "lines": [
+      "新增符文卡【燃烧精血】。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "16213110214904670224:0",
+    "articleId": "16213110214904670224",
+    "version": "7.2e",
+    "major": 7,
+    "publishedAt": "2026-09-09 17:00:53",
+    "effectiveDate": "2026-09-10",
+    "sourceTitle": "《英雄联盟手游》7.2e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=16213110214904670224"
+  },
+  {
+    "label": "符文卡新增",
+    "category": "新增",
+    "section": "符文卡新增",
+    "lines": [
+      "新增符文卡：魄罗之王的弹跳、魄罗爆破手、魄罗脑袋、最终都市列车、转得我眩晕了、注魔、升级：花晓之剑、信念者的强化、狂热者、双发快射。具体效果可在更新后查看符文图鉴。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6909026084858112167:0",
+    "articleId": "6909026084858112167",
+    "version": "7.2d",
+    "major": 7,
+    "publishedAt": "2026-08-26 17:00:00",
+    "effectiveDate": "2026-08-26",
+    "sourceTitle": "《英雄联盟手游》7.2d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6909026084858112167"
+  },
+  {
+    "label": "控制强化",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "永久提升的治疗护盾强度：0.4% >>> 1%",
+      "永久提升的最大生命值：4 + 1000%治疗护盾强度 >>> 10 + 2000%治疗护盾强度",
+      "冷却：0.5秒 >>> 1秒"
+    ],
+    "cardIds": [
+      81
+    ],
+    "cardNames": [
+      "控制强化"
+    ],
+    "id": "9547134435511589672:9",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "抗性强化",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每1点护甲和魔抗提供的技能急速：0.2 >>> 0.3",
+      "每20点护甲和魔抗提供的体型：1% >>> 2%",
+      "最多提供的技能急速：100 >>> 150",
+      "最多提供的体型：50% >>> 100%"
+    ],
+    "cardIds": [
+      79
+    ],
+    "cardNames": [
+      "抗性强化"
+    ],
+    "id": "9547134435511589672:8",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "持续冷却",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每次减少的冷却时间：1.5秒 >>> 2秒"
+    ],
+    "cardIds": [
+      80
+    ],
+    "cardNames": [
+      "持续冷却"
+    ],
+    "id": "9547134435511589672:7",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "雷霆",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "使用终极技能后获得的强化效果持续时间：12秒 >>> 20秒"
+    ],
+    "cardIds": [
+      62
+    ],
+    "cardNames": [
+      "雷霆"
+    ],
+    "id": "9547134435511589672:6",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "三昧神风",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "新增向中心拖拽效果，可触发飞沙走石"
+    ],
+    "cardIds": [
+      97
+    ],
+    "cardNames": [
+      "三昧神风"
+    ],
+    "id": "9547134435511589672:5",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "箭雨·岚",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "第一段眩晕效果的前摇时间加快，眩晕时间降低"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "9547134435511589672:4",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "愈战愈勇",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每层效果翻倍，最高层数减半",
+      "持续时间：12秒 >>> 20秒"
+    ],
+    "cardIds": [
+      52
+    ],
+    "cardNames": [
+      "愈战愈勇"
+    ],
+    "id": "9547134435511589672:3",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "共法契",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "充能速度提升40%"
+    ],
+    "cardIds": [
+      99
+    ],
+    "cardNames": [
+      "共法契"
+    ],
+    "id": "9547134435511589672:2",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "进一步修复了部分近战英雄可以随机到亮出你的剑的问题。"
+    ],
+    "cardIds": [
+      151
+    ],
+    "cardNames": [
+      "亮出你的剑"
+    ],
+    "id": "9547134435511589672:15",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "血契燃尽",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "最多提供的攻击力：60 >>> 80",
+      "最多提供的法术强度：120 >>> 180"
+    ],
+    "cardIds": [
+      161
+    ],
+    "cardNames": [
+      "血契燃尽"
+    ],
+    "id": "9547134435511589672:14",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "血契战甲",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每损失1%生命值提供的装备急速：0.8 >>> 1.2"
+    ],
+    "cardIds": [
+      68
+    ],
+    "cardNames": [
+      "血契战甲"
+    ],
+    "id": "9547134435511589672:13",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "法力狂涌",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "治疗效果：法力消耗的150% >>> 200%"
+    ],
+    "cardIds": [
+      82
+    ],
+    "cardNames": [
+      "法力狂涌"
+    ],
+    "id": "9547134435511589672:12",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "连劫",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "永久适应之力：0.2 >>> 0.4"
+    ],
+    "cardIds": [
+      98
+    ],
+    "cardNames": [
+      "连劫"
+    ],
+    "id": "9547134435511589672:11",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "低速引爆",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "造成伤害：15+5/等级 >>> 20+8/等级"
+    ],
+    "cardIds": [
+      164
+    ],
+    "cardNames": [
+      "低速引爆"
+    ],
+    "id": "9547134435511589672:10",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "生生不息",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "护盾持续时间：6秒 >>> 10秒"
+    ],
+    "cardIds": [
+      63
+    ],
+    "cardNames": [
+      "生生不息"
+    ],
+    "id": "9547134435511589672:1",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "物理转法术",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "转化比例：240% >>> 270%"
+    ],
+    "cardIds": [
+      171
+    ],
+    "cardNames": [
+      "物理转法术"
+    ],
+    "id": "9547134435511589672:0",
+    "articleId": "9547134435511589672",
+    "version": "7.2b",
+    "major": 7,
+    "publishedAt": "2026-07-29 17:00:00",
+    "effectiveDate": "2026-07-29",
+    "sourceTitle": "7.2b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=9547134435511589672"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了近战英雄可以获取亮出你的剑的问题；"
+    ],
+    "cardIds": [
+      151
+    ],
+    "cardNames": [
+      "亮出你的剑"
+    ],
+    "id": "5258978945524240691:6",
+    "articleId": "5258978945524240691",
+    "version": "7.2a",
+    "major": 7,
+    "publishedAt": "2026-07-15 17:00:00",
+    "effectiveDate": "2026-07-15",
+    "sourceTitle": "《英雄联盟手游》7.2a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=5258978945524240691"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了氪金大佬和好运来提供的装备格子无法叠加的问题；"
+    ],
+    "cardIds": [
+      118
+    ],
+    "cardNames": [
+      "氪金大佬"
+    ],
+    "id": "5258978945524240691:5",
+    "articleId": "5258978945524240691",
+    "version": "7.2a",
+    "major": 7,
+    "publishedAt": "2026-07-15 17:00:00",
+    "effectiveDate": "2026-07-15",
+    "sourceTitle": "《英雄联盟手游》7.2a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=5258978945524240691"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了烟之雾消与位移技能的一些交互失效问题；"
+    ],
+    "cardIds": [
+      93
+    ],
+    "cardNames": [
+      "烟之雾消"
+    ],
+    "id": "5258978945524240691:4",
+    "articleId": "5258978945524240691",
+    "version": "7.2a",
+    "major": 7,
+    "publishedAt": "2026-07-15 17:00:00",
+    "effectiveDate": "2026-07-15",
+    "sourceTitle": "《英雄联盟手游》7.2a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=5258978945524240691"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了装备实现器无法增益真实伤害的问题；"
+    ],
+    "cardIds": [
+      54
+    ],
+    "cardNames": [
+      "真实伤害"
+    ],
+    "id": "5258978945524240691:3",
+    "articleId": "5258978945524240691",
+    "version": "7.2a",
+    "major": 7,
+    "publishedAt": "2026-07-15 17:00:00",
+    "effectiveDate": "2026-07-15",
+    "sourceTitle": "《英雄联盟手游》7.2a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=5258978945524240691"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了炼狱导管可以被英雄技能外的灼烧类技能触发的问题；"
+    ],
+    "cardIds": [
+      147
+    ],
+    "cardNames": [
+      "炼狱导管"
+    ],
+    "id": "5258978945524240691:2",
+    "articleId": "5258978945524240691",
+    "version": "7.2a",
+    "major": 7,
+    "publishedAt": "2026-07-15 17:00:00",
+    "effectiveDate": "2026-07-15",
+    "sourceTitle": "《英雄联盟手游》7.2a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=5258978945524240691"
+  },
+  {
+    "label": "氪金大佬",
+    "category": "调整",
+    "section": "强化符文改动",
+    "lines": [
+      "删除所有特殊装备的合成路径"
+    ],
+    "cardIds": [
+      118
+    ],
+    "cardNames": [
+      "氪金大佬"
+    ],
+    "id": "5258978945524240691:1",
+    "articleId": "5258978945524240691",
+    "version": "7.2a",
+    "major": 7,
+    "publishedAt": "2026-07-15 17:00:00",
+    "effectiveDate": "2026-07-15",
+    "sourceTitle": "《英雄联盟手游》7.2a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=5258978945524240691"
+  },
+  {
+    "label": "力拔山兮",
+    "category": "调整",
+    "section": "强化符文改动",
+    "lines": [
+      "每层叠加所需时间：1秒 >>> 1.25秒",
+      "激活的持续时间：6秒 >>> 5秒"
+    ],
+    "cardIds": [
+      102
+    ],
+    "cardNames": [
+      "力拔山兮"
+    ],
+    "id": "5258978945524240691:0",
+    "articleId": "5258978945524240691",
+    "version": "7.2a",
+    "major": 7,
+    "publishedAt": "2026-07-15 17:00:00",
+    "effectiveDate": "2026-07-15",
+    "sourceTitle": "《英雄联盟手游》7.2a版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=5258978945524240691"
+  },
+  {
+    "label": "有了新符文卡，那旧的呢？",
+    "category": "新增",
+    "section": "新增符文卡",
+    "lines": [
+      "我们重做了部分经典符文卡，比如，氪金大佬能够解锁更多有意思的装备；星界躯体被队伍中唯一前排选择时会额外提供一次抽牌机会；尤里卡等部分符文卡还新增了强化机制：获得这些符文时，会随机获得1-10的强化层数，强化层数越高，符文卡数值越高。",
+      "同时，我们调整了部分经典符文卡的数值，希望能让对抗空间变得更加丰富！"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "11493213808782440908:1",
+    "articleId": "11493213808782440908",
+    "version": "7.2",
+    "major": 7,
+    "publishedAt": "2026-07-08 17:00:41",
+    "effectiveDate": "2026-07-09",
+    "sourceTitle": "《英雄联盟手游》7.2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=11493213808782440908"
+  },
+  {
+    "label": "新增符文卡",
+    "category": "新增",
+    "section": "新增符文卡",
+    "lines": [
+      "新增了六个元素回响系列的符文卡，希望每个职业都能获得更有意思的体验，同时期待各位能在跨系列地搭配出更多强力组合！",
+      "同时，还有抽象系列符文卡，以及更多的强力单卡，比如，唤灵冲击能在召唤具有生命值的召唤物时，造成一次控制效果，像婕拉这样的英雄就能因此获益。最终，希望能让不同能力的英雄都有更多上场的机会。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "11493213808782440908:0",
+    "articleId": "11493213808782440908",
+    "version": "7.2",
+    "major": 7,
+    "publishedAt": "2026-07-08 17:00:41",
+    "effectiveDate": "2026-07-09",
+    "sourceTitle": "《英雄联盟手游》7.2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=11493213808782440908"
+  },
+  {
+    "label": "符文卡新增",
+    "category": "新增",
+    "section": "符文卡新增",
+    "lines": [
+      "体修、连击等全新强化符文登场；还有更多强化符文也将加入哦！完整名单包括：",
+      "体修",
+      "窃甲之刃",
+      "一寸长",
+      "流血剑术",
+      "权柄",
+      "让子弹飞",
+      "纳什",
+      "心之柔",
+      "神佑圣盾",
+      "急急小子",
+      "你太肉了",
+      "升级·你太肉了",
+      "雪上加霜",
+      "升级·雪上加霜",
+      "本次更新后，我们还会推出限时彩蛋！存储空间、起跑线等内容都会闪亮登场，注意寻找哦！欲知详情，请参见游戏内的符文图鉴。"
+    ],
+    "cardIds": [
+      182
+    ],
+    "cardNames": [
+      "急急小子"
+    ],
+    "id": "786019637765035221:0",
+    "articleId": "786019637765035221",
+    "version": "7.1g",
+    "major": 7,
+    "publishedAt": "2026-06-10 17:00:00",
+    "effectiveDate": "2026-06-11",
+    "sourceTitle": "7.1g版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=786019637765035221"
+  },
+  {
+    "label": "自动地雷",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每多一个自动流符文卡，增加一个地雷数量。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:8",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "大杀四方",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每多一个自动流符文卡，该符文卡获得20符文卡技能急速。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:7",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "燃油瓶",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每多一个自动流符文卡，增加一个能量瓶。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:6",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "空气刀",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每多一个自动流符文卡，该符文卡获得20符文卡技能急速。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:5",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "燃油涂鸦",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "增加伤害10点，视为技能伤害。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:4",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "蓄能战盾",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "提供的护盾量 30% >>> 25%"
+    ],
+    "cardIds": [
+      134
+    ],
+    "cardNames": [
+      "蓄能战盾"
+    ],
+    "id": "3051173328508407736:3",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "砍一刀",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "基础购买金币减少 5% >>> 4%",
+      "每张符文卡额外减少 5% >>> 4%"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:2",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "一板一眼",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "攻击速度转化的攻击力比例：0.75 >>> 1"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:1",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "撞撞撞",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "冷却时间调整：40秒 >>> 60秒",
+      "击飞时间 1.5秒 >>> 0.5秒"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "3051173328508407736:0",
+    "articleId": "3051173328508407736",
+    "version": "7.1e",
+    "major": 7,
+    "publishedAt": "2026-05-13 17:00:16",
+    "effectiveDate": "2026-05-13",
+    "sourceTitle": "7.1e版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=3051173328508407736"
+  },
+  {
+    "label": "卡池调整",
+    "category": "调整",
+    "section": "卡池调整",
+    "lines": [
+      "调整了部分通用卡，使其无法在职业卡池中出现，例如：脱战护盾、锋旋等。",
+      "调整了部分功能卡，不具备对应能力的英雄无法在初始情况解锁，例如：持续转化等。",
+      "调整了部分功能卡，进入通用卡池，例如：风行等。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6829362506713771240:2",
+    "articleId": "6829362506713771240",
+    "version": "7.1d",
+    "major": 7,
+    "publishedAt": "2026-04-28 17:00:00",
+    "effectiveDate": "2026-04-28",
+    "sourceTitle": "7.1d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6829362506713771240"
+  },
+  {
+    "label": "升级·禁忌邪恶",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "提供的适应之力：2 >>> 1"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6829362506713771240:1",
+    "articleId": "6829362506713771240",
+    "version": "7.1d",
+    "major": 7,
+    "publishedAt": "2026-04-28 17:00:00",
+    "effectiveDate": "2026-04-28",
+    "sourceTitle": "7.1d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6829362506713771240"
+  },
+  {
+    "label": "符文卡上架",
+    "category": "新增",
+    "section": "符文卡上架",
+    "lines": [
+      "上架一系列符文卡，包括：强权至上、蓄能一击、砍一刀、砍一剑、砍一斧、拼好力、拼好抗、拼好速。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "6829362506713771240:0",
+    "articleId": "6829362506713771240",
+    "version": "7.1d",
+    "major": 7,
+    "publishedAt": "2026-04-28 17:00:00",
+    "effectiveDate": "2026-04-28",
+    "sourceTitle": "7.1d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=6829362506713771240"
+  },
+  {
+    "label": "符文卡调整",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "现在，当玩家“回归基本功”后将不会随机到终极技能相关的符文卡。",
+      "卡池优化，部分符文卡将只有特定职业可以随机到。"
+    ],
+    "cardIds": [
+      145
+    ],
+    "cardNames": [
+      "回归基本功"
+    ],
+    "id": "7321880555734964648:0",
+    "articleId": "7321880555734964648",
+    "version": "7.1c",
+    "major": 7,
+    "publishedAt": "2026-04-23 17:00:00",
+    "effectiveDate": "2026-04-23",
+    "sourceTitle": "《英雄联盟手游》7.1c版本更新及娱乐模式调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=7321880555734964648"
+  },
+  {
+    "label": "Bug修复",
+    "category": "修复",
+    "section": "Bug修复",
+    "lines": [
+      "修复了部分位移卡池错误刷新给无位移能力英雄的问题，包括全凭身法、狂徒豪气等"
+    ],
+    "cardIds": [
+      131
+    ],
+    "cardNames": [
+      "全凭身法"
+    ],
+    "id": "11315035100526213406:4",
+    "articleId": "11315035100526213406",
+    "version": "7.1b",
+    "major": 7,
+    "publishedAt": "2026-04-15 17:00:00",
+    "effectiveDate": "2026-04-15",
+    "sourceTitle": "7.1b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=11315035100526213406"
+  },
+  {
+    "label": "赛车升级包",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "新增机缘牌“赛车升级包”，现在普通赛车升级卡在卡池中不会再随到。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "11315035100526213406:3",
+    "articleId": "11315035100526213406",
+    "version": "7.1b",
+    "major": 7,
+    "publishedAt": "2026-04-15 17:00:00",
+    "effectiveDate": "2026-04-15",
+    "sourceTitle": "7.1b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=11315035100526213406"
+  },
+  {
+    "label": "冲冲冲",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "转向角度调整"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "11315035100526213406:2",
+    "articleId": "11315035100526213406",
+    "version": "7.1b",
+    "major": 7,
+    "publishedAt": "2026-04-15 17:00:00",
+    "effectiveDate": "2026-04-15",
+    "sourceTitle": "7.1b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=11315035100526213406"
+  },
+  {
+    "label": "物法皆修",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "增益效果死亡时将移除"
+    ],
+    "cardIds": [
+      137
+    ],
+    "cardNames": [
+      "物法皆修"
+    ],
+    "id": "11315035100526213406:1",
+    "articleId": "11315035100526213406",
+    "version": "7.1b",
+    "major": 7,
+    "publishedAt": "2026-04-15 17:00:00",
+    "effectiveDate": "2026-04-15",
+    "sourceTitle": "7.1b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=11315035100526213406"
+  },
+  {
+    "label": "稳固涂装",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "提供的生命值降低 200 >>> 100"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "11315035100526213406:0",
+    "articleId": "11315035100526213406",
+    "version": "7.1b",
+    "major": 7,
+    "publishedAt": "2026-04-15 17:00:00",
+    "effectiveDate": "2026-04-15",
+    "sourceTitle": "7.1b版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=11315035100526213406"
+  },
+  {
+    "label": "升级·急速雪球",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "100 技能急速 >>> 50 技能急速",
+      "以上就是本次版本更新的全部内容，我们还将持续优化游戏体验。非常感谢各位召唤师的反馈与关注，峡谷见！"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "10015914040677623679:2",
+    "articleId": "10015914040677623679",
+    "version": "7.1a",
+    "major": 7,
+    "publishedAt": "2026-04-10 23:14:13",
+    "effectiveDate": "2026-04-10",
+    "sourceTitle": "7.1a娱乐模式平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=10015914040677623679"
+  },
+  {
+    "label": "升级·穿透雪球",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "额外真实伤害：60~180+5%目标最大生命值 >>> 30~90+3%目标最大生命值"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "10015914040677623679:1",
+    "articleId": "10015914040677623679",
+    "version": "7.1a",
+    "major": 7,
+    "publishedAt": "2026-04-10 23:14:13",
+    "effectiveDate": "2026-04-10",
+    "sourceTitle": "7.1a娱乐模式平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=10015914040677623679"
+  },
+  {
+    "label": "升级·超大雪球",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "额外真实伤害：30~90+5%目标最大生命值 >>> 30~90+3%目标最大生命值"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "10015914040677623679:0",
+    "articleId": "10015914040677623679",
+    "version": "7.1a",
+    "major": 7,
+    "publishedAt": "2026-04-10 23:14:13",
+    "effectiveDate": "2026-04-10",
+    "sourceTitle": "7.1a娱乐模式平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=10015914040677623679"
+  },
+  {
+    "label": "符文卡调整",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "新增了“自动类”、“盈能类”、“未知系列”和其他强力单卡约40张；新增30余张升级卡；新增3张机缘牌“盈能高手”、“全自动”、“雪球升级包”；调整了符文卡牌库，期望大家获得更多的组合与搭配！"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "10431018090642873242:1",
+    "articleId": "10431018090642873242",
+    "version": "7.1",
+    "major": 7,
+    "publishedAt": "2026-04-08 11:03:35",
+    "effectiveDate": "2026-04-08",
+    "sourceTitle": "7.1版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=10431018090642873242"
+  },
+  {
+    "label": "符文卡新增",
+    "category": "新增",
+    "section": "符文卡新增",
+    "lines": [
+      "新增升级符文卡，部分符文卡或能力可以进行更高数值或机制的升级！享受极致的快乐！彩蛋“再抽亿张”可以在15级后，获得三次购买符文卡抽取次数的能力！获得更多的数值与成长！"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "10431018090642873242:0",
+    "articleId": "10431018090642873242",
+    "version": "7.1",
+    "major": 7,
+    "publishedAt": "2026-04-08 11:03:35",
+    "effectiveDate": "2026-04-08",
+    "sourceTitle": "7.1版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=10431018090642873242"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复了保命金丹能够触发生机绽放的问题"
+    ],
+    "cardIds": [
+      148
+    ],
+    "cardNames": [
+      "生机绽放"
+    ],
+    "id": "16596072694696843923:2",
+    "articleId": "16596072694696843923",
+    "version": "7.0e",
+    "major": 7,
+    "publishedAt": "2026-03-11 17:00:00",
+    "effectiveDate": "2026-03-11",
+    "sourceTitle": "7.0e版本更新及娱乐模式调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=16596072694696843923"
+  },
+  {
+    "label": "傀儡术",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "傀儡术目前存在预期之外可能引发崩溃的问题，暂时下架"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "16596072694696843923:1",
+    "articleId": "16596072694696843923",
+    "version": "7.0e",
+    "major": 7,
+    "publishedAt": "2026-03-11 17:00:00",
+    "effectiveDate": "2026-03-11",
+    "sourceTitle": "7.0e版本更新及娱乐模式调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=16596072694696843923"
+  },
+  {
+    "label": "原铸·巨型九头蛇",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "技能和普通攻击附带伤害的额外生命值系数：3% >>> 1.5%",
+      "冲击波伤害的额外生命值系数：10% >>>5%"
+    ],
+    "cardIds": [
+      141
+    ],
+    "cardNames": [
+      "原铸·巨型九头蛇"
+    ],
+    "id": "16596072694696843923:0",
+    "articleId": "16596072694696843923",
+    "version": "7.0e",
+    "major": 7,
+    "publishedAt": "2026-03-11 17:00:00",
+    "effectiveDate": "2026-03-11",
+    "sourceTitle": "7.0e版本更新及娱乐模式调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=16596072694696843923"
+  },
+  {
+    "label": "问题修复",
+    "category": "修复",
+    "section": "问题修复",
+    "lines": [
+      "修复面包系列实际数值与描述不一致的问题，现在描述为正确数值（100对应技能急速）。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "18282457663008353272:3",
+    "articleId": "18282457663008353272",
+    "version": "7.0d",
+    "major": 7,
+    "publishedAt": "2026-03-04 17:10:50",
+    "effectiveDate": "2026-03-04",
+    "sourceTitle": "7.0d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=18282457663008353272"
+  },
+  {
+    "label": "符文返场",
+    "category": "轮换",
+    "section": "符文返场",
+    "lines": [
+      "权柄、多重武装、月影神杖、原铸九头蛇。",
+      "符文的具体效果，可以在更新后查看符文图鉴。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "18282457663008353272:2",
+    "articleId": "18282457663008353272",
+    "version": "7.0d",
+    "major": 7,
+    "publishedAt": "2026-03-04 17:10:50",
+    "effectiveDate": "2026-03-04",
+    "sourceTitle": "7.0d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=18282457663008353272"
+  },
+  {
+    "label": "新增符文",
+    "category": "新增",
+    "section": "新增符文",
+    "lines": [
+      "保命金丹、枪斗术、性命兼修、养精蓄锐、坚如磐石、疾风剑术、时速之门、终焉回春、剑来、蓄能震荡、傀儡术、技能回响、叠攻剑阵、摄魂、一寸长。",
+      "符文的具体效果，可以在更新后查看符文图鉴。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "18282457663008353272:1",
+    "articleId": "18282457663008353272",
+    "version": "7.0d",
+    "major": 7,
+    "publishedAt": "2026-03-04 17:10:50",
+    "effectiveDate": "2026-03-04",
+    "sourceTitle": "7.0d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=18282457663008353272"
+  },
+  {
+    "label": "符文卡新增",
+    "category": "新增",
+    "section": "符文卡新增",
+    "lines": [
+      "此次更新，新增了15张全新的强化符文，另外还有4张过去受欢迎的符文卡和8个彩蛋返场。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "18282457663008353272:0",
+    "articleId": "18282457663008353272",
+    "version": "7.0d",
+    "major": 7,
+    "publishedAt": "2026-03-04 17:10:50",
+    "effectiveDate": "2026-03-04",
+    "sourceTitle": "7.0d版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=18282457663008353272"
+  },
+  {
+    "label": "血契狂戮",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每损失10%最大生命值提高的全能吸血 2.5% >>> 4%；上限 20% >>> 32%"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "15180282078871651410:8",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "流血剑术",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "每秒2+2%额外攻击力+1%法术强度 >>> 每秒2+4%额外攻击力+2%法术强度"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "15180282078871651410:7",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "德邦剑术",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "回复生命：10~30+10%全攻击力+40%法术强度 >>> 20~60+15%全攻击力+60%法术强度"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "15180282078871651410:6",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "德邦枪法",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "造成伤害：8% >>> 12%"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "15180282078871651410:5",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "巨人之敌",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "增伤10%~25% >>> 10%~20%"
+    ],
+    "cardIds": [
+      123
+    ],
+    "cardNames": [
+      "巨人之敌"
+    ],
+    "id": "15180282078871651410:4",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "起源·致命节奏",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "上架"
+    ],
+    "cardIds": [
+      155
+    ],
+    "cardNames": [
+      "起源·致命节奏"
+    ],
+    "id": "15180282078871651410:3",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "连击",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "上架"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "15180282078871651410:2",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "猎手本能",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "上架"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "15180282078871651410:1",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "符文卡调整",
+    "category": "调整",
+    "section": "符文卡调整",
+    "lines": [
+      "优化部分符文的随机"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "15180282078871651410:0",
+    "articleId": "15180282078871651410",
+    "version": "7.0a2",
+    "major": 7,
+    "publishedAt": "2026-01-28 17:00:47",
+    "effectiveDate": "2026-01-28",
+    "sourceTitle": "7.0a2版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=15180282078871651410"
+  },
+  {
+    "label": "返场与下架",
+    "category": "轮换",
+    "section": "返场与下架",
+    "lines": [
+      "我们返场了一些旧版本热门符文，例如：反伤装甲、精准奇才、歌利亚巨人、面包系列等",
+      "一些符文卡同样被轮换下架，如明星专属的“荣耀符文卡”"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "12219149068302378558:2",
+    "articleId": "12219149068302378558",
+    "version": "7.0",
+    "major": 7,
+    "publishedAt": "2026-01-21 17:00:23",
+    "effectiveDate": "2026-01-22",
+    "sourceTitle": "《英雄联盟手游》7.0版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=12219149068302378558"
+  },
+  {
+    "label": "符文新增",
+    "category": "新增",
+    "section": "符文新增",
+    "lines": [
+      "本次更新新增大量全新符文卡：",
+      "解锁飞剑能力的独特飞剑系列（【寻踪飞剑】【御剑习得】【剑招万千】）",
+      "独自锻体获得超强属性的【体修】",
+      "并且不同流派都获得强力单卡，尝试获取并解锁新的独特体验。符文卡的效果与细节，可以在游戏内查看“符文图鉴”。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "12219149068302378558:1",
+    "articleId": "12219149068302378558",
+    "version": "7.0",
+    "major": 7,
+    "publishedAt": "2026-01-21 17:00:23",
+    "effectiveDate": "2026-01-22",
+    "sourceTitle": "《英雄联盟手游》7.0版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=12219149068302378558"
+  },
+  {
+    "label": "新增局外符文卡推荐与编辑",
+    "category": "新增",
+    "section": "新增局外符文卡推荐与编辑",
+    "lines": [
+      "可以在局外编辑自己想要选择的符文卡牌，若局内随机到该符文卡牌时会出现提醒；还能参考其他玩家的卡牌图鉴，更好地进行对局选择。"
+    ],
+    "cardIds": [],
+    "cardNames": [],
+    "id": "12219149068302378558:0",
+    "articleId": "12219149068302378558",
+    "version": "7.0",
+    "major": 7,
+    "publishedAt": "2026-01-21 17:00:23",
+    "effectiveDate": "2026-01-22",
+    "sourceTitle": "《英雄联盟手游》7.0版本更新及平衡性调整公告",
+    "sourceUrl": "https://lolm.qq.com/v2/news-page.html?docid=12219149068302378558"
+  }
+]

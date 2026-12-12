@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-12T17:19:57+08:00",
+  "fromVersion": "7.3h",
+  "latestOfficialVersion": "7.3h",
+  "scan": {
+    "offline": true,
+    "scanned": 32,
+    "excluded": 0
+  },
+  "warnings": [
+    {
+      "articleId": "4812317336369542594",
+      "version": "7.0g",
+      "reason": "公告主要为图片，需核对符文卡改动，未宣称无变化"
+    }
+  ],
+  "applied": [],
+  "unmatched": [],
+  "dataVersion": "7.3h",
+  "historyCount": 122
+}

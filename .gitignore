@@ -1,0 +1,7 @@
+_site/
+maintenance/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
