@@ -37,8 +37,9 @@ visible=[r for r in history if r.get('major')==major and r.get('effectiveDate','
 (root/'updates.js').write_text('window.RUNE_UPDATES='+json.dumps(visible,ensure_ascii=False)+';',encoding='utf8')
 page=(root/'index.html').read_text(encoding='utf8')
 page=re.sub(r'<span class="version">[^<]+</span>','<span class="version">'+meta['dataVersion']+'</span>',page)
-page=re.sub(r'<title>[^<]+</title>','<title>符文大乱斗 · 符文卡图鉴 '+meta['dataVersion']+'</title>',page)
+page=re.sub(r'<title>[^<]+</title>','<title>英雄联盟手游符文大乱斗·符文卡图鉴 '+meta['dataVersion']+'</title>',page)
 active_count=sum(r.get('active',True) for r in data)
 page=re.sub(r'<strong>\d+</strong><span>张符文卡</span>','<strong>'+str(active_count)+'</strong><span>张符文卡</span>',page)
 (root/'index.html').write_text(page,encoding='utf8')
 print(f'Published {len(visible)} update records for major {major}.')
+

@@ -50,6 +50,8 @@ jobs:
           node --check app.js
           node --check history-view.js
           node --check text-format.js
+          node --check recommendations.js
+          node tests/test_recommendations.cjs
       - name: Save updated data in the repository
         if: steps.sync.outcome == 'success'
         run: |
@@ -60,6 +62,11 @@ jobs:
             git commit -m "Update official CN rune-card announcements"
             git push
           fi
+      - name: Synchronize recommendation version and rune IDs
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python -X utf8 tools/sync_recommendations.py
       - name: Prepare browser files
         run: python -X utf8 tools/prepare_site.py
       - name: Configure GitHub Pages
