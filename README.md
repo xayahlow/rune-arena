@@ -4,7 +4,16 @@
 > 支持电脑与手机访问，快速查找效果、理解词条、追踪版本改动。
 
 ---
+<p align="center">
+  <a href="https://xayahlow.github.io/rune-arena/">
+    <img src="https://img.shields.io/badge/✨_在线访问-符文卡图鉴-8B5CF6?style=for-the-badge" alt="在线访问符文卡图鉴">
+  </a>
+</p>
 
+<p align="center">
+   <a href="https://xayahlow.github.io/rune-arena/"><strong>点击进入符文大乱斗 · 符文卡图鉴</strong></a>
+</p>
+---
 ## 🔍 功能一览
 
 | 功能 | 说明 |
