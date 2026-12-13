@@ -1,0 +1,3 @@
+[functions.sync-rune-catalog]
+verify_jwt = false
+entrypoint = "./functions/sync-rune-catalog/index.js"

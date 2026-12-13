@@ -1,29 +1,36 @@
-# 共享投稿配置与独立审批
+# 共享投稿与独立审批
 
-玩家页面不含管理员登录、审批按钮或管理密钥。公开读取当前大版本的 pending / approved 投稿；rejected 不向玩家提供。投稿只能调用专用函数，版本、时间和 pending 状态由数据库写入。匿名和普通登录用户均无修改、删除或直接插入表的权限。
+当前数据库已连接，玩家无需账号即可提交符文组合。新投稿以 pending（待审核）展示；approved 为已通过，rejected 不公开。玩家页面没有管理员登录或审批入口。
 
-## 首次配置
+## 维护者审核
 
-1. 在 Supabase 控制台创建组织和项目。SQL Editor 执行 `001_recommendations.sql`，仅执行一次。
-2. 将项目 URL 和 publishable key（或旧版 anon key）填入仓库 `recommendation-config.js`。**禁止填入 secret / service_role key**。
-3. GitHub 仓库 Settings → Secrets and variables → Actions：创建变量 `SUPABASE_URL` 和密钥 `SUPABASE_SERVICE_ROLE_KEY`。后者只保存在 Actions Secrets，绝不提交到仓库或发到聊天。
-4. 提交后运行发布工作流；它会调用 `sync_rune_catalog`，同步当前网站版本和允许的符文 ID。同步失败会停止部署，避免网页与服务端版本不一致。数据库未配置时网页暂停投稿，保留图鉴访问。
-5. 用公开 key 验证：可以读取当前大版本的待审核/已通过记录，不能直接 INSERT、UPDATE、DELETE，不能调用 `sync_rune_catalog`；经投稿函数写入的状态始终是 pending，旧网页版本不能提交。
+1. 登录 [Supabase 项目控制台](https://supabase.com/dashboard/project/kbmmcuvycfotmfznhghj/editor)，进入 Table Editor，选择 **rune_recommendations**。
+2. 筛选 `status = pending`，核对 title、description、rune_ids（对应 data.json 中的 id）。
+3. 将 **status** 改为 `approved` 并保存，即通过；改为 `rejected` 即移除。可改回 `pending` 恢复。reviewed_at 自动记录状态变更时间。
+4. 玩家刷新网页或点击“刷新推荐”即可看到结果。不要修改投稿的 game_version、created_at 或 id。
 
-## 维护者审批
+仅给实际维护者项目控制台权限，普通玩家不需要 Supabase 账号。
 
-进入 Supabase Dashboard → 项目 → Table Editor → rune_recommendations，将筛选条件设为 `status = pending`。核对标题、符文卡与描述，将 status 改为 `approved` 即通过，改为 `rejected` 即移除。可恢复为 pending。reviewed_at 自动记录最后一次状态变更时间。玩家点击“刷新推荐”或重新打开网页即可看到结果。
+## 版本更新
 
-仅向实际维护者授予项目控制台权限。网页没有登录入口；知道数据库地址和公开 key 也无法审批。拒绝投稿保留在库中，方便恢复，不需要永久删除。
+GitHub Pages 发布工作流使用 GitHub 签发的短期 OIDC 令牌调用 sync-rune-catalog。服务端验证签名、有效期、audience、仓库、main 分支、工作流文件和事件类型，然后从此仓库指定提交读取版本和符文列表。PR、其他仓库、其他工作流和普通公开 key 均不能同步。
 
-## 大版本更新
+管理密钥仅由 Supabase Edge Runtime 提供，网页、仓库和 GitHub Secrets 均不需要保存它。网站只包含项目 URL 和公开 publishable key。同步失败会停止发布，保留现有网页。
 
-发布工作流在版本公告更新后同步 catalog。进入 8.x 后，数据库读取策略自动隐藏 7.x 投稿，前端也只显示当前大版本。历史数据仍保留在数据库，不会删除。
+进入 8.x 后，数据库策略和前端自动隐藏 7.x 推荐；历史记录留在数据库以便维护者查看，不删除。旧版本页面会被拒绝投稿，提示刷新。
+
+## 权限与验证
+
+- rune_catalog、rune_recommendations 均启用 RLS。匿名和普通账号仅可读取当前大版本待审核及已通过记录，无表写入、删除或审批权限。
+- 投稿函数只接受标题、描述、符文 ID、预期版本。数据库决定 pending 状态、发布时间和实际版本。
+- 特权实现放在非 API 暴露的 rune_private；public 函数使用 SECURITY INVOKER。sync_rune_catalog 只允许 service_role。
+- 002_verify_permissions.sql 可在 SQL Editor 运行：验证匿名/普通账号不能越权、无效符文与过期版本被拒绝、移除记录与旧大版本不可见。测试事务最后回滚。
+- 首次建表脚本 001 已在项目执行，不要再次执行。之后结构变更应新增迁移并运行安全/性能检查。
 
 ## 运维说明
 
-匿名投稿目前不包含验证码或按 IP 限流，公开开放前需评估垃圾投稿量；不能把浏览器按钮限制视为防刷措施。待审核描述会公开展示，请维护者及时处理不当内容。标题和说明用 textContent 渲染，不解释 HTML。
+匿名投稿尚未加入验证码或按 IP 限流；如出现垃圾投稿可在控制台将其设为 rejected。待审核内容公开，勿填写隐私信息。文本用 textContent 渲染，不解释 HTML。
 
-更改数据库结构时应新增迁移文件，不要再次运行首次建表文件。本仓库测试覆盖接口请求、状态/版本筛选和无管理入口；连接后仍需执行真实数据库权限验证。
+源代码：supabase/functions/sync-rune-catalog/index.js。该函数的 Supabase JWT 网关关闭，是因为调用者使用 GitHub 发行的 JWT；函数内部严格验证 GitHub JWT，不能仅关闭验证后直接部署无鉴权函数。
 
-参考：[Supabase RLS](https://supabase.com/docs/guides/database/postgres/row-level-security)、[数据库函数权限](https://supabase.com/docs/guides/database/functions)。
+参考：[Supabase RLS](https://supabase.com/docs/guides/database/postgres/row-level-security)、[GitHub OIDC](https://docs.github.com/en/actions/reference/security/oidc)。

@@ -1,3 +1,2 @@
-// Only the project URL and PUBLIC publishable/anon key belong here.
-// Never put a service_role key or secret key in this browser file.
-window.RECOMMENDATION_CONFIG={url:'',publishableKey:''};
+// Public project configuration; never store service or secret keys here.
+window.RECOMMENDATION_CONFIG={url:'https://kbmmcuvycfotmfznhghj.supabase.co',publishableKey:'sb_publishable_hi5Fz1tSqe9KZoZCwRmOTw_bqVqUgFK'};
