@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-23T20:29:16+08:00",
+  "checkedAt": "2026-12-24T20:38:02+08:00",
   "fromVersion": "7.3h",
-  "latestOfficialVersion": "7.3h",
+  "latestOfficialVersion": "7.3i",
   "scan": {
     "offline": false,
     "scanned": 450,
-    "excluded": 417
+    "excluded": 416
   },
   "warnings": [
     {
@@ -16,6 +16,6 @@
   ],
   "applied": [],
   "unmatched": [],
-  "dataVersion": "7.3h",
+  "dataVersion": "7.3i",
   "historyCount": 122
 }
