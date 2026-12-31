@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-30T20:58:21+08:00",
+  "checkedAt": "2026-12-31T21:16:40+08:00",
   "fromVersion": "7.3i",
   "latestOfficialVersion": "7.3i",
   "scan": {
     "offline": false,
     "scanned": 500,
-    "excluded": 463
+    "excluded": 464
   },
   "warnings": [
     {
